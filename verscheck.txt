@@ -9,4 +9,4 @@
 Доступно только для просмотра DeepSeek. 
 Если необходимо уточнять в моде где-то новейшую версию, то спокойно пиши только число указанное в этом файле.
 
-link (webhook):
+link (webhook): https://github.com/KittyCat-code/DeepSeekResonance/blob/main/verscheck.txt
